@@ -9,5 +9,10 @@ pkgs.mkShellNoCC {
 
     # shell.nix
     nixfmt
+
+    # *.py
+    python314Packages.uv
+    python314Packages.ty
+    python314Packages.ruff
   ];
 }
