@@ -7,3 +7,4 @@
 !shell.nix
 
 !extract_ranges.py
+!batch_extract_ranges.py
