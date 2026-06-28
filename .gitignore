@@ -5,3 +5,5 @@
 !LICENSE
 
 !shell.nix
+
+!extract_ranges.py
