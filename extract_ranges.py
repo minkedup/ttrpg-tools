@@ -2,6 +2,10 @@
 """
 Use the provided slices to slice subsets of pages out of a source PDF and into a
 new separate PDF.
+
+System Dependencies:
+- qpdf
+- pdfunite (poppler-utils)
 """
 
 from typing import Iterable, TypeAlias
